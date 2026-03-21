@@ -1,0 +1,119 @@
+.home-hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px 0 60px;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 60px;
+}
+
+.hero-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 4.5rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--color-text);
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.hero-desc {
+  font-size: 1.05rem;
+  color: var(--color-text-light);
+  max-width: 420px;
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.home-hero-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 180px;
+  padding-top: 10px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  border-left: 2px solid var(--color-accent);
+  padding-left: 18px;
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text);
+  letter-spacing: -0.02em;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-text-light);
+}
+
+.home-section {
+  margin-bottom: 60px;
+}
+
+.info-block p {
+  font-size: 0.97rem;
+  color: var(--color-text-light);
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.info-block p:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 14px;
+}
+
+.section-text {
+  font-size: 0.97rem;
+  color: var(--color-text-light);
+  line-height: 1.9;
+  max-width: 700px;
+}
+
+.home-transport {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  padding: 36px 40px;
+}
+
+@media (max-width: 768px) {
+  .home-hero {
+    flex-direction: column;
+    gap: 30px;
+    padding: 24px 0 40px;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .home-hero-stats {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}

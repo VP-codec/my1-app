@@ -1,0 +1,10 @@
+.photos-empty {
+  padding: 60px 0;
+}
+
+.photos-hint {
+  margin-top: 18px;
+  font-size: 0.88rem;
+  color: var(--color-text-light);
+  font-style: italic;
+}

@@ -1,0 +1,102 @@
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  background: none;
+  border: 1px solid var(--color-border);
+  padding: 8px 20px;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-light);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.filter-btn.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #fff;
+}
+
+.landmarks-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.landmark-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  padding: 30px;
+  transition: border-color 0.2s ease;
+}
+
+.landmark-card:hover {
+  border-color: var(--color-accent-light);
+}
+
+.landmark-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.landmark-category {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 400;
+}
+
+.landmark-year {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+  font-family: var(--font-heading);
+}
+
+.landmark-name {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.landmark-address {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+  font-style: italic;
+}
+
+.landmark-desc {
+  font-size: 0.9rem;
+  color: var(--color-text-light);
+  line-height: 1.8;
+}
+
+.no-results {
+  color: var(--color-text-light);
+  font-size: 0.95rem;
+  padding: 30px 0;
+}
+
+@media (max-width: 768px) {
+  .landmarks-list {
+    grid-template-columns: 1fr;
+  }
+}

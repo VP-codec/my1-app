@@ -1,33 +1,28 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route, NavLink } from 'react-router-dom';
-import CityInfo from './components/CityInfo';
-import MainAttraction from './components/MainAttraction';
-import OtherAttractions from './components/OtherAttractions';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import Home from './components/Home';
+import Landmarks from './components/Landmarks';
 import Photos from './components/Photos';
+import Register from './components/Register';
 import './App.css';
 
 function App() {
   return (
     <Router>
       <div className="app">
-        <header className="header">
-          <h1>Рівне</h1>
-          <nav>
-            <NavLink to="/" end className={({ isActive }) => isActive ? 'active' : ''}>Про місто</NavLink>
-            <NavLink to="/main" className={({ isActive }) => isActive ? 'active' : ''}>Головна пам'ятка</NavLink>
-            <NavLink to="/other" className={({ isActive }) => isActive ? 'active' : ''}>Інші пам'ятки</NavLink>
-            <NavLink to="/photos" className={({ isActive }) => isActive ? 'active' : ''}>Фотографії</NavLink>
-          </nav>
-        </header>
-
-        <main>
+        <Navbar />
+        <main className="main-content">
           <Routes>
-            <Route path="/" element={<CityInfo />} />
-            <Route path="/main" element={<MainAttraction />} />
-            <Route path="/other" element={<OtherAttractions />} />
+            <Route path="/" element={<Home />} />
+            <Route path="/landmarks" element={<Landmarks />} />
             <Route path="/photos" element={<Photos />} />
+            <Route path="/register" element={<Register />} />
           </Routes>
         </main>
+        <footer className="footer">
+          <p>Рівне — місто на заході України</p>
+        </footer>
       </div>
     </Router>
   );
